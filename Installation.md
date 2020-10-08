@@ -1,3 +1,5 @@
+# >> [Download latest release](https://github.com/Endermanbugzjfc/MakeCode-RailwayConstructor/releases/latest) <<
+
 # The Code Connection App
 This is a MakeCode programme, neither a plugin nor an addon.
 
