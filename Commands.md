@@ -1,10 +1,10 @@
 | Command | Action |
 | ------- | ------ |
-| <kbd> .rb.help  </kbd> | Display the available commands list |
-| <kbd> .rb.rw  </kbd> | Initialize a railway builder |
-| <kbd> .rb.build </kbd> | Start building the railway |
-| <kbd> .rb.end </kbd> | Close all the initialized builders |
-| <kbd> .rb.block </kbd> | Set the floor block of the railway to the nearest dropped item |
-| <kbd> .rb.a1 </kbd> | Confirm railway builder direction |
-| <kbd> .rb.a2 </kbd> | Rotate railway builder |
-| <kbd> .rb.debug </kbd> | Forgot what this actually does |
+| <kbd> .rb.help  </kbd> | Display the [available commands list](https://github.com/Endermanbugzjfc/MakeCode-RailwayConstructor/wiki/Commands/) |
+| <kbd> .rb.rw  </kbd> | [Initialize a railway builder](https://github.com/Endermanbugzjfc/MakeCode-RailwayConstructor/wiki/Initialize-a-builder) |
+| <kbd> .rb.build </kbd> | [Start building the railway](https://github.com/Endermanbugzjfc/MakeCode-RailwayConstructor/wiki/Start-building) |
+| <kbd> .rb.end </kbd> | [Close all the initialized builders](https://github.com/Endermanbugzjfc/MakeCode-RailwayConstructor/wiki/Start-building#close) |
+| <kbd> .rb.block </kbd> | [Set the floor block of the railway to the nearest dropped item](https://github.com/Endermanbugzjfc/MakeCode-RailwayConstructor/wiki/Start-building#close) |
+| <kbd> .rb.a1 </kbd> | [Confirm railway builder direction](https://github.com/Endermanbugzjfc/MakeCode-RailwayConstructor/wiki/Start-building#close) |
+| <kbd> .rb.a2 </kbd> | [Rotate railway builder](https://github.com/Endermanbugzjfc/MakeCode-RailwayConstructor/wiki/Start-building#close) |
+| <kbd> .rb.debug </kbd> | [Forgot what this actually does](https://github.com/Endermanbugzjfc/MakeCode-RailwayConstructor/wiki/Debugging) |
